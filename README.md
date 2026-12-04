@@ -6,12 +6,12 @@ This entry sums up the world news of 3 December 2026 in a single picture: an AI 
 [![rank](https://make.fun/badge/news-image-20261203/Houyuang/news-image-20261203/rank.svg)](https://make.fun/bounty/news-image-20261203)
 [![reward](https://make.fun/badge/news-image-20261203/Houyuang/news-image-20261203/reward.svg)](https://make.fun/bounty/news-image-20261203)
 
-## Running it
+## How to run
 
 ```sh
-deno run --allow-read main.ts
+node main.ts
 ```
 
-The program checks that the entry image is present and prints its absolute path to stdout.
+You will need Node 22. The script looks for the entry picture in its own folder, confirms the file is there, and then writes the picture's absolute path to stdout.
 
-The entry image itself is `entry.jpg`, stored alongside `main.ts` in this repository.
+The picture itself is `entry.jpg`, kept right next to `main.ts` in this repository.
